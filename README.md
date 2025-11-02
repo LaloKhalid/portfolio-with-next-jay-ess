@@ -1,36 +1,97 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🌐 Lareb Khalid — Portfolio
 
-## Getting Started
+A personal portfolio website built with **Next.js 14 (App Router)** and deployed on **Vercel**.  
+This project showcases my background, skills, and projects as a frontend developer.
 
-First, run the development server:
+---
 
-```bash
+## 🚀 Live Demo
+
+🔗 [View Portfolio on Vercel](https://portfolio-with-next-jay-ess.vercel.app/)
+
+---
+
+## 🧱 Tech Stack
+
+- ⚡ **Next.js 14 (App Router)**
+- 💅 **CSS (globals.css)**
+- 🧩 **React Components**
+- ☁️ **Deployed via Vercel**
+- 🧠 **JavaScript / JSX**
+
+---
+
+## 📂 Project Structure
+
+src/
+├─ app/
+│ ├─ about/
+│ │ └─ page.js
+│ ├─ projects/
+│ │ └─ page.js
+│ ├─ contact/
+│ │ └─ page.js
+│ ├─ favicon.ico
+│ ├─ globals.css
+│ ├─ layout.js
+│ └─ page.js
+
+
+- `layout.js` → Shared layout (header & footer)
+- `page.js` → Homepage
+- `globals.css` → Global styles
+- Each folder in `app/` represents a route (e.g., `/about`, `/projects`)
+
+---
+
+## 🧭 Features
+
+✅ Simple and responsive design  
+✅ Organized page structure (Home, About, Projects, Contact)  
+✅ Clean global styling with CSS  
+✅ Fast deployment through Vercel  
+✅ Easy to expand with new pages or features  
+
+---
+
+## 🧑‍💻 Running Locally
+
+1. Clone this repo:
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/my-portfolio.git
+   cd my-portfolio
+
+Install dependencies:
+
+npm install
+
+
+Run the development server:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Open your browser at:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+http://localhost:3000
 
-## Learn More
+🚀 Deployment
 
-To learn more about Next.js, take a look at the following resources:
+This project is deployed using Vercel
+.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Push changes to the main branch on GitHub.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Vercel automatically rebuilds and redeploys.
 
-## Deploy on Vercel
+Check the live site URL in your Vercel dashboard.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+🧩 Future Improvements
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Add Tailwind CSS for better design
+
+Add a contact form using Next.js API routes
+
+Integrate dynamic project data (from JSON or CMS)
+
+Add dark/light mode toggle
