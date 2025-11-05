@@ -1,26 +1,25 @@
 import Link from 'next/link';
 
 const Projects = [
-    { name: "Portfolio Website", description: 'A personal portfolio website built with Next.js and Tailwind CSS to showcase my projects and skills.'},
-    { name: "E-commerce Store", description: 'An online store built with React and Redux, featuring product listings, shopping cart, and checkout functionality.'},
-    { name: "Blog Platform", description: 'A blogging platform developed using Next.js and Markdown, allowing users to create and share blog posts easily.' },
+    { id: 1, name: "Scrum Board", description: 'A personal portfolio website built with Next.js and Tailwind CSS to showcase my projects and skills.'},
+    { id: 2, name: "Travel App", description: 'An online store built with React and Redux, featuring product listings, shopping cart, and checkout functionality.'},
+    { id: 3, name: "Movie App", description: 'A blogging platform developed using Next.js and Markdown, allowing users to create and share blog posts easily.' },
 ];
 
-
-export default function ProjectsPage(){
-    return(
-        <main style={{padding: "2rem"}}>    
+export default function ProjectsPage() {
+    return (
+        <main style={{ padding: "2rem" }}>
             <h1>My Projects</h1>
             <ul>
-                {Projects.map((project, index) => (
-                    <li key={index} style={{marginBottom: "1.5rem"}}>
-                        <h2>{project.name}</h2>
-                        <p>{project.description}</p>
-                        <a href={project.link} target="_blank" rel="noopener noreferrer">View Project</a>
+                {Projects.map((project) => (
+                    <li key={project.id}>
+                        <Link href={`/Projects/${project.name.replace(/\s+/g, '-')}`}>
+                            {project.name}
+                        </Link> - {project.description}
                     </li>
                 ))}
             </ul>
-        <Link href="/">Back to Home</Link>
+            <Link href="/">Back to Home</Link>
         </main>
-    )
+    );
 }
